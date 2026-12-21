@@ -16,6 +16,7 @@ Sie ersetzt die frühere zweigeteilte Seite (diese Startseite plus das Repo `vit
 | News | eine Datei pro Eintrag in `_posts/` (Dateiname `JJJJ-MM-TT-titel.md`) |
 | Kontakt-Links | `_data/socials.yml` |
 | Allgemeine Einstellungen | `_config.yml` |
+| Akzentfarbe (hell) | Ende von `assets/css/main.scss` |
 
 Die Publikationsliste ist aus `publications/publications.bib` im privaten Repo `application_docs` abgeleitet (ohne Vorlesungsskript, ohne interne Felder).
 Bei neuen Publikationen beide Dateien aktuell halten.
