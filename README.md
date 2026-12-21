@@ -30,7 +30,7 @@ Bei neuen Publikationen beide Dateien aktuell halten.
 
 ## Veröffentlichung
 
-Ein Push auf `master` startet den GitHub-Actions-Workflow `.github/workflows/deploy.yml`.
+Ein Push auf `main` (bzw. bis zur Umbenennung `master`) startet den GitHub-Actions-Workflow `.github/workflows/deploy.yml`.
 Er baut die Seite und legt das Ergebnis im Branch `gh-pages` ab; GitHub Pages muss deshalb unter Settings → Pages auf „Deploy from a branch: gh-pages / (root)“ stehen.
 Externe Bibliotheken und Schriften werden beim Bauen heruntergeladen und von GitHub Pages selbst ausgeliefert (`third_party_libraries.download: true`), es gibt kein Tracking.
 
