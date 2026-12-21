@@ -1,0 +1,119 @@
+# CV content for the /cv/ page (RenderCV-style YAML, rendered by al_folio_cv).
+# Facts follow the baseline CV in the private application_docs repository.
+cv:
+  name: Dr.-Ing. Florian Mirus
+  label: Principal Robotics & AI Engineer
+  email: mirus.florian@gmail.com
+  location: Heidelberg area, Germany
+
+  social_networks:
+    - network: LinkedIn
+      username: dr-florian-mirus
+    - network: GitHub
+      username: fmirus
+
+  sections:
+    Experience:
+      - company: Autonomous Reply GmbH
+        position: Principal Robotics & AI Engineer
+        location: Munich, Germany
+        start_date: 2026-01
+        end_date: present
+        highlights:
+          - Technical lead for ROS 2-based robotics projects, from solution architecture and customer communication to deployment on real systems.
+          - Indoor drone navigation with RealSense and RTAB-Map SLAM, including containerized onboard software (Apptainer on ARM64) and automated 3D map generation.
+          - Simulation-based test platform combining NVIDIA Isaac Sim, ROS 2 and scenario execution, with automated test pipelines.
+          - Mentoring of junior colleagues.
+
+      - company: Autonomous Reply GmbH
+        position: Senior Software Developer
+        location: Munich, Germany
+        start_date: 2025-04
+        end_date: 2025-12
+        highlights:
+          - Cloud-based dataset and ML pipeline on Azure (Databricks, Voxel51, Azure ML) for multi-sensor data.
+          - Drone-based outdoor inventory with a 2D-to-3D detection and georeferencing approach.
+          - AGV simulation demo with NVIDIA Isaac Sim and scenario execution.
+
+      - company: Intel Labs
+        position: Researcher Dependable Driving Automation and Robotics
+        location: Karlsruhe, Germany
+        start_date: 2021-05
+        end_date: 2025-03
+        highlights:
+          - Applied research on safety in robotics and automated driving with focus on edge computing, scenario-based testing, perception and AI, published at IEEE ICRA, IEEE CASE and IEEE/RSJ IROS.
+          - Co-developed scenario execution, an open-source library for scenario-based robotics testing, presented at ROSCon Global and ROSCon DE 2024.
+          - ROS 2, Docker and Kubernetes for distributed robotics systems; Gazebo-based simulation workflows.
+          - Led sub-projects in publicly funded research initiatives on the safety of distributed automated driving systems.
+
+      - company: BMW AG
+        position: Research Scientist Machine Learning and Robotics
+        location: Munich, Germany
+        start_date: 2018-11
+        end_date: 2021-04
+        highlights:
+          - Neuromorphic computing, power-efficient AI, machine learning and robotics for automotive applications.
+          - Led sub-projects in publicly funded initiatives on AI accelerators for automotive use cases.
+          - Co-organized the IROS 2019 workshop "Towards Cognitive Vehicles - perception, learning and decision making under real-world constraints. Is bio-inspiration helpful?"
+
+      - company: BMW AG
+        position: Industrial Ph.D. Candidate
+        location: Munich, Germany
+        start_date: 2015-11
+        end_date: 2018-10
+        summary: Member of the BMW Group Ph.D. program ProMotion.
+        highlights:
+          - Object detection, trajectory prediction and planning for automated driving using CNNs, LSTMs, spiking neural networks and online learning.
+
+      - company: Fraunhofer Institute for Manufacturing Engineering and Automation IPA
+        position: Research Associate
+        location: Stuttgart, Germany
+        start_date: 2011-11
+        end_date: 2015-10
+        highlights:
+          - Navigation for mobile robots and AGVs in industrial and domestic environments, including localization, path planning, sensor fusion and SLAM with ROS (Python/C++).
+          - Navigation and localization software for AGVs deployed in an automotive production plant.
+
+    Education:
+      - institution: Technical University of Munich
+        location: Munich, Germany
+        url: https://www.tum.de/en/
+        area: Electrical and Computer Engineering
+        studyType: Dr.-Ing.
+        start_date: 2015-11
+        end_date: 2020-12
+        highlights:
+          - "Thesis: Towards a cognitive automotive environment model: a novel approach based on distributed representations and spiking neural networks"
+          - Research visit at the Computational Neuroscience Research Group, University of Waterloo, Canada (2017).
+
+      - institution: Heidelberg University
+        location: Heidelberg, Germany
+        url: https://www.uni-heidelberg.de/en
+        area: Mathematics, minor in computer science
+        studyType: Diploma
+        start_date: 2004-10
+        end_date: 2011-06
+        highlights:
+          - "Thesis: Galois Groups of Relative Frobenius-Modules"
+
+    Skills:
+      - name: Robotics
+        icon: fa-solid fa-robot
+        keywords: "ROS 2, Nav2, SLAM (RTAB-Map, Gmapping), navigation and path planning, sensor fusion, drones, simulation (Gazebo, NVIDIA Isaac Sim), scenario-based testing"
+      - name: Machine learning
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, TensorFlow, Keras, computer vision, anomaly detection, neuromorphic computing, data pipelines, model deployment"
+      - name: Software
+        icon: fa-solid fa-code
+        keywords: "Python, C/C++, Git, CI/CD, DVC, Docker, Podman, Apptainer, Kubernetes"
+      - name: Cloud
+        icon: fa-solid fa-cloud
+        keywords: "Azure (Databricks, ML, storage), AWS (EC2, ECR, S3)"
+
+    Languages:
+      - name: German
+        summary: "Native"
+      - name: English
+        summary: "Business fluent"
+      - name: French
+        summary: "Basic communication skills"
