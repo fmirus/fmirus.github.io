@@ -1,13 +1,21 @@
-# OS X
-.DS_Store
-
-# Jekyll build
-/_site/
+_site
+.bundle
+.DS_store
+.idea
+.jekyll-cache
 .jekyll-metadata
-Gemfile.lock
+.ruby-version
+.sass-cache
+.tweet-cache
+.venv
+assets/libs/
+assets/rendercv/rendercv_output/*.typ
+al-folio-upgrade-report.md
+node_modules/
+output/playwright/
+test-results/
+vendor
 
-# webstorm
-.idea/
-
-# others
-*.swp
+# Python bytecode from bin/ helper scripts
+__pycache__/
+*.pyc
