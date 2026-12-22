@@ -1,42 +1,43 @@
 # fmirus.github.io
 
-Persönliche Website von Florian Mirus: https://fmirus.github.io
+Personal website of Florian Mirus: https://fmirus.github.io
 
-Die Seite ist komplett auf Englisch und basiert auf dem Jekyll-Theme [al-folio](https://github.com/alshedivat/al-folio).
-Sie ersetzt die frühere zweigeteilte Seite (diese Startseite plus das Repo `vitae` für den Lebenslauf).
+The site is entirely in English and based on the Jekyll theme [al-folio](https://github.com/alshedivat/al-folio).
+It replaces the former two-part site (this home page plus the `vitae` repository for the CV).
 
-## Wo welcher Inhalt steht
+## Where to find what
 
-| Seite | Datei |
+| Page | File |
 | --- | --- |
-| About (Startseite) | `_pages/about.md`, Profilfoto `assets/img/prof_pic.jpg` |
-| CV | `_data/cv.yml` (Inhalt), `_pages/cv.md` (Seite) |
-| Publications | `_bibliography/papers.bib`, Patente in `_bibliography/patents.bib` |
-| Projects | eine Datei pro Projekt in `_projects/` |
-| News | eine Datei pro Eintrag in `_posts/` (Dateiname `JJJJ-MM-TT-titel.md`) |
-| Kontakt-Links | `_data/socials.yml` |
-| Allgemeine Einstellungen | `_config.yml` |
-| Akzentfarbe (hell) | Ende von `assets/css/main.scss` |
+| About (home page) | `_pages/about.md`, profile photo `assets/img/prof_pic.jpg` |
+| CV | `_data/cv.yml` (content), `_pages/cv.md` (page) |
+| Publications | `_bibliography/papers.bib`, patents in `_bibliography/patents.bib` |
+| Projects | one file per project in `_projects/` |
+| News | one file per entry in `_posts/` (file name `YYYY-MM-DD-title.md`) |
+| Contact links | `_data/socials.yml` |
+| General settings | `_config.yml` |
+| Accent colour (light theme) | end of `assets/css/main.scss` |
 
-Die Publikationsliste ist aus `publications/publications.bib` im privaten Repo `application_docs` abgeleitet (ohne Vorlesungsskript, ohne interne Felder).
-Bei neuen Publikationen beide Dateien aktuell halten.
+The publication list is derived from a private master BibTeX file (internal fields removed).
+When adding a publication, keep both files up to date.
 
-## Alte Adressen
+## Old URLs
 
-- `/vitae/` leitet auf `/cv/` weiter, `/news.html` auf `/news/`, `/projects.html` auf `/projects/` (Dateien in `_pages/redirects/`).
-- Alte Blogeinträge behalten ihre Adresse (`/titel.html`), weil `permalink: /:title.html` in `_config.yml` gesetzt ist.
-- `/vitae/static/docs/diploma_thesis.pdf` liegt als Kopie unter `vitae/static/docs/`.
-- Damit `/vitae/` hier ankommt, muss im Repo `vitae` die GitHub-Pages-Veröffentlichung abgeschaltet sein.
+- `/vitae/` redirects to `/cv/`, `/news.html` to `/news/`, `/projects.html` to `/projects/` (files in `_pages/redirects/`).
+- Old blog posts keep their URL (`/title.html`) because `permalink: /:title.html` is set in `_config.yml`.
+- `/vitae/static/docs/diploma_thesis.pdf` is kept as a copy under `vitae/static/docs/`.
+- The old `vitae` repository is unpublished and archived; otherwise GitHub Pages would serve it at `/vitae/` instead of the redirect.
 
-## Veröffentlichung
+## Deployment
 
-Ein Push auf `main` (bzw. bis zur Umbenennung `master`) startet den GitHub-Actions-Workflow `.github/workflows/deploy.yml`.
-Er baut die Seite und legt das Ergebnis im Branch `gh-pages` ab; GitHub Pages muss deshalb unter Settings → Pages auf „Deploy from a branch: gh-pages / (root)“ stehen.
-Externe Bibliotheken und Schriften werden beim Bauen heruntergeladen und von GitHub Pages selbst ausgeliefert (`third_party_libraries.download: true`), es gibt kein Tracking.
+A push to `main` triggers the GitHub Actions workflow `.github/workflows/deploy.yml`.
+It builds the site and pushes the result to the `gh-pages` branch, so GitHub Pages must be set to "Deploy from a branch: gh-pages / (root)" under Settings → Pages.
+Pull requests against `main` only run the build as a check; they do not deploy.
+Third-party libraries and fonts are downloaded at build time and served by GitHub Pages itself (`third_party_libraries.download: true`); there is no tracking.
 
-## Lokal ansehen
+## Local preview
 
-Voraussetzungen: Ruby 3.3 mit Bundler, ImageMagick (`convert`).
+Requirements: Ruby 3.2 or newer with Bundler and the Ruby headers (on Ubuntu/WSL: `sudo apt install ruby-full build-essential zlib1g-dev`), ImageMagick (`convert`).
 
 ```sh
 bundle config set --local path vendor/bundle
@@ -44,4 +45,5 @@ bundle install
 LANG=C.UTF-8 bundle exec jekyll serve
 ```
 
-Danach im Browser http://localhost:4000 öffnen; Änderungen an Dateien werden automatisch neu gebaut.
+Then open http://localhost:4000 in the browser; changed files are rebuilt automatically.
+Changes to `_config.yml` require restarting `jekyll serve`. After a deployment, reload with Ctrl+F5 if the browser still shows an old page.
